@@ -14,6 +14,7 @@
 | [Torrust](https://github.com/torrust/torrust-index)                                         | A suite of client-server software for hosting online torrent indexes. Support both private and public torrents. Written in Rust and Vue. |
 | [TorrentPier](https://github.com/torrentpier/torrentpier)                             | Bull-powered BitTorrent tracker engine with forum functionality (Based on phpBB). Supported announcers: Ocelot and XBT.                  |
 | [Arcadia](https://github.com/Arcadia-Solutions/arcadia)                             | Content-agnostic frontend/backend/tracker. Modular design and features. Rust/VueJS.                  |
+| [ArtCore Tracker](https://github.com/Ruf790/mybb-based-torrent-tracker) | Private BitTorrent tracker in PHP 8.5 built on MyBB. Ratings, comments with attachments, requests, reseed requests, claim system, Hit & Run, IMDb and MediaInfo cards. |
 
 
 ### 🐢 Sporadic Development
